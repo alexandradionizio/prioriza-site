@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#070A10">
@@ -8,32 +10,45 @@
 <title>Central de Ajuda — PRIORIZA</title>
 <link rel="icon" href="../assets/logo.svg">
 <link rel="stylesheet" href="../styles.css">
+
+<link rel="canonical" href="https://alexandradionizio.github.io/prioriza-site/ajuda/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="PRIORIZA">
+<meta property="og:title" content="Central de Ajuda — PRIORIZA">
+<meta property="og:description" content="Central de Ajuda do PRIORIZA: pessoas prioritárias, alertas, segunda chamada, horários, mesclagem, backup e suporte.">
+<meta property="og:url" content="https://alexandradionizio.github.io/prioriza-site/ajuda/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Central de Ajuda — PRIORIZA">
+<meta name="twitter:description" content="Central de Ajuda do PRIORIZA: pessoas prioritárias, alertas, segunda chamada, horários, mesclagem, backup e suporte.">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Pular para o conteúdo</a>
 <header class="nav">
 <div class="container nav-in">
 <a class="brand" href="../"><img src="../assets/logo.svg" alt=""><span>PRIORIZA</span></a>
-<nav class="nav-links"><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos</a><a href="../suporte/">Suporte</a></nav>
+<nav class="nav-links" aria-label="Navegação principal"><a href="../">Início</a><a href="../ajuda/" aria-current="page">Ajuda</a><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos</a><a href="../suporte/">Suporte</a></nav><details class="mobile-menu"><summary aria-label="Menu de navegação"><span class="menu-symbol" aria-hidden="true">☰</span><span>Menu</span></summary><nav aria-label="Navegação móvel"><a href="../">Início</a><a href="../ajuda/" aria-current="page">Ajuda</a><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos</a><a href="../suporte/">Suporte</a></nav></details>
 </div>
 </header>
 
-<main class="legal">
+<main id="main-content" tabindex="-1" class="legal">
 <div class="container">
 <article>
 <div class="breadcrumb"><a href="../">Início</a> › Ajuda</div>
 <h1>Central de Ajuda</h1>
 <p class="lead">Aprenda a configurar o PRIORIZA, entender cada regra e resolver as dúvidas mais comuns.</p>
 
+<nav class="help-quick" aria-label="Atalhos da ajuda"><a href="#faq">Perguntas frequentes</a><a href="#compatibilidade">Compatibilidade</a><a href="#solucao">Resolver problemas</a><a href="../suporte/">Falar com suporte</a></nav>
 <div class="help-grid">
-<a class="card help-link" href="#planos"><div class="icon">💜</div><h3>Grátis e Pro</h3><p>Entenda o que fica disponível em cada versão.</p></a>
-<a class="card help-link" href="#primeiros-passos"><div class="icon">⚡</div><h3>Primeiros passos</h3><p>Configuração inicial, permissões e teste do alerta.</p></a>
-<a class="card help-link" href="#pessoas"><div class="icon">👤</div><h3>Pessoas prioritárias</h3><p>Adicionar, remover prioridade e identidades.</p></a>
-<a class="card help-link" href="#regras"><div class="icon">🎛️</div><h3>Regras por pessoa</h3><p>Chamadas, mensagens, e-mails, som e vibração.</p></a>
-<a class="card help-link" href="#segunda-chamada"><div class="icon">📞</div><h3>Segunda chamada</h3><p>Como funciona a janela de 5 minutos.</p></a>
-<a class="card help-link" href="#horarios"><div class="icon">🕒</div><h3>Horários</h3><p>Dias, início, fim e janelas que atravessam a meia-noite.</p></a>
-<a class="card help-link" href="#mesclar"><div class="icon">🔗</div><h3>Mesclar pessoas</h3><p>Unir registros duplicados sem alterar a agenda do celular.</p></a>
-<a class="card help-link" href="#protecao"><div class="icon">🔕</div><h3>Proteção</h3><p>Som normal, Vibrar, Silencioso e Não Perturbe.</p></a>
-<a class="card help-link" href="#backup"><div class="icon">☁️</div><h3>Backup</h3><p>Conta Google, restauração, exclusão e desconexão.</p></a>
+<a class="card help-link" href="#planos"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d='M12 21 3 12a5 5 0 0 1 9-6 5 5 0 0 1 9 6z'/></svg></div><h3>Grátis e Pro</h3><p>Entenda o que fica disponível em cada versão.</p></a>
+<a class="card help-link" href="#primeiros-passos"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d='m13 2-9 12h7l-1 8 10-12h-7z'/></svg></div><h3>Primeiros passos</h3><p>Configuração inicial, permissões e teste do alerta.</p></a>
+<a class="card help-link" href="#pessoas"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx='12' cy='8' r='3'/><path d='M5 21v-2a7 7 0 0 1 14 0v2'/></svg></div><h3>Pessoas prioritárias</h3><p>Adicionar, remover prioridade e identidades.</p></a>
+<a class="card help-link" href="#regras"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d='M4 6h16M4 12h16M4 18h16'/><circle cx='8' cy='6' r='2'/><circle cx='16' cy='12' r='2'/><circle cx='10' cy='18' r='2'/></svg></div><h3>Regras por pessoa</h3><p>Chamadas, mensagens, e-mails, som e vibração.</p></a>
+<a class="card help-link" href="#segunda-chamada"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d='M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 2-2 3-4 2C9 19 5 15 3 7c-1-2 0-4 2-4z'/></svg></div><h3>Segunda chamada</h3><p>Como funciona a janela de 5 minutos.</p></a>
+<a class="card help-link" href="#horarios"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx='12' cy='12' r='9'/><path d='M12 6v6l4 2'/></svg></div><h3>Horários</h3><p>Dias, início, fim e janelas que atravessam a meia-noite.</p></a>
+<a class="card help-link" href="#mesclar"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d='m10 13 4-4m-6 6-2 2a4 4 0 0 1-6-6l5-5a4 4 0 0 1 6 0m2 3 2-2a4 4 0 0 1 6 6l-5 5a4 4 0 0 1-6 0' transform='translate(1 1)'/></svg></div><h3>Mesclar pessoas</h3><p>Unir registros duplicados sem alterar a agenda do celular.</p></a>
+<a class="card help-link" href="#protecao"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d='m3 3 18 18M9 18h6M6 10v3l-2 3h12M10 4a6 6 0 0 1 8 6v3l2 3'/></svg></div><h3>Proteção</h3><p>Som normal, Vibrar, Silencioso e Não Perturbe.</p></a>
+<a class="card help-link" href="#backup"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d='M7 18a5 5 0 1 1 1-10 6 6 0 0 1 11 3 4 4 0 0 1-1 7z'/></svg></div><h3>Backup</h3><p>Conta Google, restauração, exclusão e desconexão.</p></a>
 </div>
 
 <h2 id="planos">PRIORIZA Grátis e PRIORIZA Pro</h2>
@@ -42,8 +57,9 @@
 <div class="notice"><strong>Importante:</strong> não há anúncios nem assinatura recorrente no modelo atual. O preço do Pro é apresentado pela Google Play quando o produto estiver disponível.</div>
 
 <h2 id="primeiros-passos">Primeiros passos</h2>
+<p>O PRIORIZA tem Android 8.0 (API 26) como versão mínima. A compatibilidade de cada recurso depende do aparelho, das permissões e da versão do sistema.</p>
 <p>Na primeira abertura, o PRIORIZA apresenta uma configuração guiada. O objetivo é liberar somente os acessos necessários para o funcionamento do app. Na versão Grátis, o backup não faz parte da configuração inicial; ele fica disponível no PRIORIZA Pro.</p>
-<p>Depois da configuração, abra <strong>Ajustes</strong> para conferir o estado da proteção. Em <strong>Mais opções</strong>, use <strong>Testar alerta prioritário</strong> para confirmar que o aparelho consegue reproduzir o alerta.</p>
+<ol class="list setup-steps"><li><strong>Preparar sua proteção:</strong> confira o aparelho e comece a configuração.</li><li><strong>Reconhecer suas pessoas:</strong> escolha os contatos ou permita o acesso quando solicitado.</li><li><strong>Escutar as notificações:</strong> libere o acesso e aguarde a conexão do leitor.</li><li><strong>Manter o PRIORIZA acordado:</strong> em aparelhos Xiaomi, Redmi e POCO, ajuste a inicialização automática e a bateria conforme as instruções.</li><li><strong>Permitir os alertas:</strong> autorize as notificações do PRIORIZA.</li><li><strong>Funcionar no Não Perturbe:</strong> libere a autorização quando solicitado.</li><li><strong>Salvar suas configurações:</strong> conecte a Conta Google se desejar usar o backup do Pro.</li><li><strong>Tudo pronto:</strong> confira os acessos e conclua. Você também pode testar o alerta.</li></ol><p>Algumas etapas podem não aparecer, dependendo do aparelho e da versão do PRIORIZA.</p><p>Depois da configuração, abra <strong>Ajustes</strong> e confira a proteção. Se estiver desativada, toque em <strong>Ativar</strong>. Em <strong>Mais opções</strong>, configure a proteção automática ou use <strong>Testar alerta prioritário</strong>. Para refazer as etapas, acesse <strong>Ajustes → Revisar configuração inicial</strong>.</p>
 
 <h2 id="pessoas">Pessoas prioritárias</h2>
 <p>O PRIORIZA prioriza <strong>pessoas, não aplicativos</strong>. Abra <strong>Pessoas</strong> e adicione quem realmente precisa conseguir chamar sua atenção. No PRIORIZA Grátis, é possível manter até <strong>3 pessoas prioritárias</strong>; o Pro remove esse limite.</p>
@@ -65,8 +81,8 @@
 <li><strong>Pausar esta pessoa por 1 hora:</strong> suspende temporariamente os alertas daquela pessoa sem apagar suas regras.</li>
 </ul>
 
-<h3>Como colocar um som diferente em uma pessoa</h3>
-<p>Esse é um recurso do <strong>PRIORIZA Pro</strong>. Abra <strong>Pessoas → escolha a pessoa → Toque</strong>. O Android abrirá o seletor de sons. Escolha o toque desejado e volte ao PRIORIZA. Essa escolha pertence somente àquela pessoa.</p>
+<h3>Como personalizar os sons de uma pessoa</h3>
+<p>Esse é um recurso do <strong>PRIORIZA Pro</strong>. Abra <strong>Pessoas → escolha a pessoa → Toque</strong>. O Android abrirá o seletor de sons. Escolha o toque desejado e volte ao PRIORIZA. Essa escolha pertence somente àquela pessoa. O Pro permite personalizar separadamente o som das mensagens e o toque das ligações.</p>
 
 <h2 id="segunda-chamada">Segunda chamada e a janela de 5 minutos · Pro</h2>
 <p>A opção <strong>Exigir segunda chamada em até 5 min</strong> serve para situações em que você não quer que a primeira tentativa já gere o alerta prioritário do PRIORIZA.</p>
@@ -86,7 +102,7 @@
 <p>Na tela de mesclagem, procure os registros, selecione os que pertencem à mesma pessoa e escolha qual será o registro principal. Depois confirme a mesclagem.</p>
 <p>Se precisar voltar atrás, a própria tela oferece <strong>Desfazer mesclagem</strong>. Os registros voltam a aparecer separadamente no PRIORIZA.</p>
 
-<h2 id="protecao">Estados da proteção</h2>
+<h2 id="protecao">Estados da proteção</h2><p>Com a proteção automática ativada, o PRIORIZA acompanha os modos de som do aparelho:</p>
 <ul class="list">
 <li>🔊 <strong>Som normal · Em espera</strong> — o aparelho já está audível, então o PRIORIZA evita duplicar o som.</li>
 <li>📳 <strong>Vibrar · Som prioritário</strong> — o aparelho já vibra; o PRIORIZA pode acrescentar o som prioritário sem vibrar novamente.</li>
@@ -109,7 +125,9 @@
 <p>O PRIORIZA depende das informações que o Android e cada aplicativo apresentam nas notificações. Uma atualização do WhatsApp, Instagram, TikTok, Telegram, Gmail ou outro aplicativo pode mudar esse formato e exigir uma atualização de compatibilidade do PRIORIZA.</p>
 <p>Se uma identidade não puder ser confirmada com segurança, o PRIORIZA pode pedir que você diga a qual pessoa aquele remetente pertence. Essa confirmação serve para evitar que um nome parecido seja tratado como prioridade por engano.</p>
 
+<h2 id="solucao">O alerta não funcionou?</h2><ol class="list"><li>Confira se a proteção e os acessos necessários estão ativos.</li><li>Verifique se a pessoa está marcada como prioritária e não está pausada.</li><li>Confira as regras de mensagens, chamadas, horários e segunda chamada, quando aplicáveis.</li><li>Use o teste de alerta em Ajustes para verificar a reprodução do som.</li><li>Se o problema continuar, consulte a compatibilidade ou envie um relato pelo suporte.</li></ol><p><a href="#compatibilidade">Consultar compatibilidade</a> · <a href="../suporte/">Falar com suporte</a></p>
 <h2 id="faq">Perguntas frequentes</h2>
+<div class="faq-search" hidden><label for="faq-query">Buscar nas perguntas frequentes</label><div class="faq-search-row"><input id="faq-query" type="search" placeholder="Ex.: backup, horário, alerta" autocomplete="off" aria-describedby="faq-status"><button id="faq-clear" type="button" class="btn btn-secondary" hidden>Limpar</button></div><p id="faq-status" role="status" aria-live="polite"></p></div>
 <div class="faq">
 
 <details><summary>Quantas pessoas posso priorizar no Grátis?</summary><p>Até 3 pessoas prioritárias. O PRIORIZA Pro remove esse limite.</p></details>
@@ -124,7 +142,7 @@
 
 <details><summary>E com o Não Perturbe ativado?</summary><p>O PRIORIZA possui proteção para esse estado, mas precisa das autorizações necessárias do Android. O resultado também pode variar conforme fabricante e versão do sistema.</p></details>
 
-<details><summary>Por que o PRIORIZA fica em espera quando o som normal está ligado?</summary><p>Porque o aparelho já está audível. O PRIORIZA evita duplicar um alerta que o próprio sistema já consegue reproduzir normalmente.</p></details>
+<details><summary>Por que o PRIORIZA fica em espera quando o som normal está ligado?</summary><p>Com a proteção automática ligada, o aparelho já está audível no modo normal. O PRIORIZA evita duplicar o alerta nesse estado.</p></details>
 
 <details><summary>Como adiciono uma pessoa prioritária?</summary><p>Abra Pessoas e use o botão de adicionar pessoas prioritárias. No Android 17 ou mais recente, você escolhe os contatos pelo seletor oficial do sistema.</p></details>
 
@@ -196,17 +214,14 @@
 
 </div>
 
+<p><a href="#main-content">Voltar ao início da ajuda</a></p>
 <h2>Precisa de mais ajuda?</h2>
 <p>Se a resposta não estiver aqui, fale com o <a href="../suporte/"><strong>Suporte PRIORIZA</strong></a> ou escreva para <a href="mailto:produtos.aps.suporte@gmail.com"><strong>produtos.aps.suporte@gmail.com</strong></a>.</p>
 </article>
 </div>
 </main>
 
-<footer class="footer">
-<div class="container footer-in">
-<div>PRIORIZA · Pessoas, não aplicativos.</div>
-<div class="footer-links"><a href="../">Início</a><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos</a><a href="../suporte/">Suporte</a></div>
-</div>
-</footer>
+<footer class="footer"><div class="container footer-in"><div><strong>PRIORIZA</strong><br>Pessoas, não aplicativos.<br><small>© <span data-year>2026</span> APS</small></div><nav class="footer-links" aria-label="Navegação do rodapé"><a href="../">Início</a><a href="../ajuda/" aria-current="page">Ajuda</a><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos</a><a href="../suporte/">Suporte</a></nav></div></footer>
+<script src="../script.js" defer></script>
 </body>
 </html>
