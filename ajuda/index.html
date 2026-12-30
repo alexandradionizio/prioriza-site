@@ -27,7 +27,7 @@
 <header class="nav">
 <div class="container nav-in">
 <a class="brand" href="../"><img src="../assets/logo.svg" alt=""><span>PRIORIZA</span></a>
-<nav class="nav-links" aria-label="Navegação principal"><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos</a><a href="../suporte/">Suporte</a></nav><details class="mobile-menu"><summary aria-label="Menu de navegação"><span class="menu-symbol" aria-hidden="true">☰</span><span>Menu</span></summary><nav aria-label="Navegação móvel"><a href="../">Início</a><a href="../ajuda/">Central de Ajuda</a><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos de Uso</a><a href="../suporte/">Suporte</a></nav></details>
+<nav class="nav-links" aria-label="Navegação principal"><a href="../">Início</a><a href="../ajuda/" aria-current="page">Ajuda</a><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos</a><a href="../suporte/">Suporte</a></nav><details class="mobile-menu"><summary aria-label="Menu de navegação"><span class="menu-symbol" aria-hidden="true">☰</span><span>Menu</span></summary><nav aria-label="Navegação móvel"><a href="../">Início</a><a href="../ajuda/" aria-current="page">Ajuda</a><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos</a><a href="../suporte/">Suporte</a></nav></details>
 </div>
 </header>
 
@@ -59,7 +59,7 @@
 <h2 id="primeiros-passos">Primeiros passos</h2>
 <p>O PRIORIZA tem Android 8.0 (API 26) como versão mínima. A compatibilidade de cada recurso depende do aparelho, das permissões e da versão do sistema.</p>
 <p>Na primeira abertura, o PRIORIZA apresenta uma configuração guiada. O objetivo é liberar somente os acessos necessários para o funcionamento do app. Na versão Grátis, o backup não faz parte da configuração inicial; ele fica disponível no PRIORIZA Pro.</p>
-<p>Depois da configuração, abra <strong>Ajustes</strong> para conferir o estado da proteção. Em <strong>Mais opções</strong>, use <strong>Testar alerta prioritário</strong> para confirmar que o aparelho consegue reproduzir o alerta.</p>
+<ol class="list setup-steps"><li><strong>Preparar sua proteção:</strong> confira o aparelho e comece a configuração.</li><li><strong>Reconhecer suas pessoas:</strong> escolha os contatos ou permita o acesso quando solicitado.</li><li><strong>Escutar as notificações:</strong> libere o acesso e aguarde a conexão do leitor.</li><li><strong>Manter o PRIORIZA acordado:</strong> em aparelhos Xiaomi, Redmi e POCO, ajuste a inicialização automática e a bateria conforme as instruções.</li><li><strong>Permitir os alertas:</strong> autorize as notificações do PRIORIZA.</li><li><strong>Funcionar no Não Perturbe:</strong> libere a autorização quando solicitado.</li><li><strong>Salvar suas configurações:</strong> conecte a Conta Google se desejar usar o backup do Pro.</li><li><strong>Tudo pronto:</strong> confira os acessos e conclua. Você também pode testar o alerta.</li></ol><p>Algumas etapas podem não aparecer, dependendo do aparelho e da versão do PRIORIZA.</p><p>Depois da configuração, abra <strong>Ajustes</strong> e confira a proteção. Se estiver desativada, toque em <strong>Ativar</strong>. Em <strong>Mais opções</strong>, configure a proteção automática ou use <strong>Testar alerta prioritário</strong>. Para refazer as etapas, acesse <strong>Ajustes → Revisar configuração inicial</strong>.</p>
 
 <h2 id="pessoas">Pessoas prioritárias</h2>
 <p>O PRIORIZA prioriza <strong>pessoas, não aplicativos</strong>. Abra <strong>Pessoas</strong> e adicione quem realmente precisa conseguir chamar sua atenção. No PRIORIZA Grátis, é possível manter até <strong>3 pessoas prioritárias</strong>; o Pro remove esse limite.</p>
@@ -102,7 +102,7 @@
 <p>Na tela de mesclagem, procure os registros, selecione os que pertencem à mesma pessoa e escolha qual será o registro principal. Depois confirme a mesclagem.</p>
 <p>Se precisar voltar atrás, a própria tela oferece <strong>Desfazer mesclagem</strong>. Os registros voltam a aparecer separadamente no PRIORIZA.</p>
 
-<h2 id="protecao">Estados da proteção</h2>
+<h2 id="protecao">Estados da proteção</h2><p>Com a proteção automática ativada, o PRIORIZA acompanha os modos de som do aparelho:</p>
 <ul class="list">
 <li>🔊 <strong>Som normal · Em espera</strong> — o aparelho já está audível, então o PRIORIZA evita duplicar o som.</li>
 <li>📳 <strong>Vibrar · Som prioritário</strong> — o aparelho já vibra; o PRIORIZA pode acrescentar o som prioritário sem vibrar novamente.</li>
@@ -127,7 +127,7 @@
 
 <h2 id="solucao">O alerta não funcionou?</h2><ol class="list"><li>Confira se a proteção e os acessos necessários estão ativos.</li><li>Verifique se a pessoa está marcada como prioritária e não está pausada.</li><li>Confira as regras de mensagens, chamadas, horários e segunda chamada, quando aplicáveis.</li><li>Use o teste de alerta em Ajustes para verificar a reprodução do som.</li><li>Se o problema continuar, consulte a compatibilidade ou envie um relato pelo suporte.</li></ol><p><a href="#compatibilidade">Consultar compatibilidade</a> · <a href="../suporte/">Falar com suporte</a></p>
 <h2 id="faq">Perguntas frequentes</h2>
-<div class="faq-search" hidden><label for="faq-query">Buscar nas perguntas frequentes</label><input id="faq-query" type="search" placeholder="Ex.: backup, horário, alerta" autocomplete="off"><p id="faq-status" role="status"></p></div>
+<div class="faq-search" hidden><label for="faq-query">Buscar nas perguntas frequentes</label><div class="faq-search-row"><input id="faq-query" type="search" placeholder="Ex.: backup, horário, alerta" autocomplete="off" aria-describedby="faq-status"><button id="faq-clear" type="button" class="btn btn-secondary" hidden>Limpar</button></div><p id="faq-status" role="status" aria-live="polite"></p></div>
 <div class="faq">
 
 <details><summary>Quantas pessoas posso priorizar no Grátis?</summary><p>Até 3 pessoas prioritárias. O PRIORIZA Pro remove esse limite.</p></details>
@@ -142,7 +142,7 @@
 
 <details><summary>E com o Não Perturbe ativado?</summary><p>O PRIORIZA possui proteção para esse estado, mas precisa das autorizações necessárias do Android. O resultado também pode variar conforme fabricante e versão do sistema.</p></details>
 
-<details><summary>Por que o PRIORIZA fica em espera quando o som normal está ligado?</summary><p>Porque o aparelho já está audível. O PRIORIZA evita duplicar um alerta que o próprio sistema já consegue reproduzir normalmente.</p></details>
+<details><summary>Por que o PRIORIZA fica em espera quando o som normal está ligado?</summary><p>Com a proteção automática ligada, o aparelho já está audível no modo normal. O PRIORIZA evita duplicar o alerta nesse estado.</p></details>
 
 <details><summary>Como adiciono uma pessoa prioritária?</summary><p>Abra Pessoas e use o botão de adicionar pessoas prioritárias. No Android 17 ou mais recente, você escolhe os contatos pelo seletor oficial do sistema.</p></details>
 
@@ -221,12 +221,7 @@
 </div>
 </main>
 
-<footer class="footer">
-<div class="container footer-in">
-<div>PRIORIZA · Pessoas, não aplicativos.</div>
-<div class="footer-links"><a href="../">Início</a><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos</a><a href="../suporte/">Suporte</a></div>
-</div>
-</footer>
-<script src="../script.js"></script>
+<footer class="footer"><div class="container footer-in"><div><strong>PRIORIZA</strong><br>Pessoas, não aplicativos.<br><small>© <span data-year>2026</span> APS</small></div><nav class="footer-links" aria-label="Navegação do rodapé"><a href="../">Início</a><a href="../ajuda/" aria-current="page">Ajuda</a><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos</a><a href="../suporte/">Suporte</a></nav></div></footer>
+<script src="../script.js" defer></script>
 </body>
 </html>
