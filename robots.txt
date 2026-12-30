@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://alexandradionizio.github.io/prioriza-site/sitemap.xml
