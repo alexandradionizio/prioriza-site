@@ -27,10 +27,15 @@ jobs:
       - name: Configurar Pages
         uses: actions/configure-pages@v5
 
+      - name: Preparar arquivos públicos
+        run: |
+          mkdir -p _site
+          cp index.html styles.css script.js robots.txt _site/
+          cp -R assets ajuda privacidade termos suporte _site/
       - name: Enviar site
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: _site
 
       - name: Publicar
         id: deployment
